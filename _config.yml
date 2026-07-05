@@ -5,9 +5,9 @@ description: >-
   助力中国服装品牌出海，拆解 TikTok / Instagram 等社媒，
   内容、审美与文化叙事。
 baseurl: ""
-url: "https://YOUR_GITHUB_USERNAME.github.io/fashion-overseas-blog"
-twitter_username: YOUR_TWITTER_HANDLE
-github_username: YOUR_GITHUB_USERNAME
+url: "https://junwenZhang.github.io/fashion-overseas-blog"
+twitter_username: junwenZhang
+github_username: junwenZhang
 
 # 构建设置
 markdown: kramdown
