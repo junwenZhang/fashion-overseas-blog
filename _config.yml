@@ -1,0 +1,41 @@
+---
+title: 时尚出海课代表
+email: fashion.overseas@example.com
+description: >-
+  助力中国服装品牌出海，拆解 TikTok / Instagram 等社媒，
+  内容、审美与文化叙事。
+baseurl: ""
+url: "https://YOUR_GITHUB_USERNAME.github.io/fashion-overseas-blog"
+twitter_username: YOUR_TWITTER_HANDLE
+github_username: YOUR_GITHUB_USERNAME
+
+# 构建设置
+markdown: kramdown
+highlighter: rouge
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# 分页
+paginate: 10
+paginate_path: "/page:num/"
+
+# 默认设置
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "时尚出海课代表"
+
+# 集合
+collections:
+  posts:
+    output: true
+    permalink: /:year/:month/:day/:title/
+
+# SEO
+google_analytics: ""  # 可以后续添加 GA 追踪码
